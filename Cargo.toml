@@ -1,0 +1,19 @@
+[package]
+name = "model-fingerprint"
+version = "0.1.1"
+edition = "2021"
+description = "Content-derived fingerprints for GGUF and safetensors model files"
+license = "MIT"
+
+[lib]
+name = "model_fingerprint"
+
+[[bin]]
+name = "model-fingerprint"
+path = "src/main.rs"
+
+[dependencies]
+sha2 = "0.10"
+
+[dev-dependencies]
+serde_json = "1"
